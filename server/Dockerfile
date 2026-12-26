@@ -1,5 +1,5 @@
 # Use a specific version of the official Node.js image
-FROM node:20.17.0-alpine
+FROM node:26.15.1-alpine
 
 # Set the working directory inside the container
 WORKDIR /app/server
